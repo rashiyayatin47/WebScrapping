@@ -1,0 +1,12 @@
+URL: https://books.toscrape.com/
+Allowed: True
+
+URL: https://books.toscrape.com/catalogue/
+Allowed: True
+
+URL: https://quotes.toscrape.com/
+Allowed: True
+
+URL: https://quotes.toscrape.com/catalogue/
+Allowed: True
+

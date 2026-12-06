@@ -1,0 +1,7 @@
+url,result
+https://books.toscrape.com/,True
+https://books.toscrape.com/catalogue/,True
+https://quotes.toscrape.com/,True
+https://quotes.toscrape.com/js/,True
+https://www.google.com/,False
+https://www.wikipedia.org/,False

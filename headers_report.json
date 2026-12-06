@@ -1,0 +1,12 @@
+{
+    "sent_headers": {
+        "User-Agent": "TOPS-DA-Student/1.0",
+        "Accept-Encoding": "gzip, deflate",
+        "Accept": "*/*",
+        "Connection": "keep-alive",
+        "Accept-Language": "en-IN"
+    },
+    "status_code": 200,
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_seconds": 1.941978
+}
